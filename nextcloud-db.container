@@ -18,8 +18,8 @@ Volume=%h/containers/nextcloud/database:/var/lib/postgresql:U,Z
 
 ReadOnly=true
 ReadOnlyTmpfs=false
-Tmpfs=/dev/shm:noexec,nosuid,size=256M
-Tmpfs=/var/run/postgresql:noexec,nosuid,size=32M
+Tmpfs=/dev/shm:noexec,nosuid,nodev,size=256M
+Tmpfs=/var/run/postgresql:noexec,nosuid,nodev,size=32M
 
 User=1000
 Group=1000

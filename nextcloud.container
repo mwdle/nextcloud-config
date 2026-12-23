@@ -49,7 +49,7 @@ Volume=./overrides/redis-session.ini:/usr/local/etc/php/conf.d/redis-session.ini
 
 ReadOnly=true
 ReadOnlyTmpfs=false
-Tmpfs=/var/run/apache2:noexec,nosuid,size=32M
+Tmpfs=/var/run/apache2:noexec,nosuid,nodev,size=32M
 
 User=www-data
 UserNS=auto
